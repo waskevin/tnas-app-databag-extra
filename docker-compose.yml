@@ -1,0 +1,10 @@
+services:
+  app:
+    image: balzack/databag:0.1.18
+    restart: unless-stopped
+    ports:
+      - "35523:7000"
+    volumes:
+      - ./app-data:/data
+    security_opt:
+      - no-new-privileges:true
